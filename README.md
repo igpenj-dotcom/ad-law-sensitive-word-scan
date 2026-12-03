@@ -12,7 +12,6 @@
 
 - 企业官网、产品/服务落地页、解决方案页的极限词与绝对化用语自查
 - 资讯/帮助/知识库文章的批量筛查（作为复核线索，单独成表）
-- 商标、域名、SSL 证书、IDC/云主机、建站等跨境服务商的全站合规体检
 - 竞品上线前自查、整改前后对比、定期巡检
 
 **不适用**
@@ -94,20 +93,6 @@ python scripts/scan_site.py --pages pages.jsonl \
 | `--rules` | 自定义规则库，默认 `assets/ad_law_rules.json` |
 | `--ad-only` | 仅保留构成商业广告且指向本站商品/服务的命中 |
 | `--drop-list` | 语境白名单 JSON，人工复核后把不违规条目永久排除 |
-
-人工复核后固化白名单：
-
-```json
-[
-  {"word": "唯一", "ctx_sub": "CFCA是由中国人民银行牵头组建的国家级金融认证中心"},
-  {"word": "100%", "ctx_sub": "100%二层隔离"}
-]
-```
-
-```bash
-python scripts/scan_site.py --pages pages.jsonl --out report.xlsx \
-  --site-name "示例公司" --ad-only --drop-list drops.json
-```
 
 ---
 
