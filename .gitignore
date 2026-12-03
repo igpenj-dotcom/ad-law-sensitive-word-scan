@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pages.jsonl.queue
+pages.jsonl
+*.xlsx
+drops.json
+.venv/
